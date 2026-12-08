@@ -6,7 +6,7 @@ Sup, I'm Prajwal Gautam (aka Prashant Gautam)
 <br/>
 <!-- Typing SVG -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Python+Developer;%20Computer+Science+Student;Music%20|%20Movie%20|%20Sports%20|%20%20Enthusiastic&center=true&width=480&height=45"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Developer;%20Computer+Science+Graduate;Music%20|%20Movie%20|%20Sports%20|%20%20Enthusiastic&center=true&width=480&height=45"></a>
 </p>
 <hr/>
 
@@ -14,8 +14,8 @@ Sup, I'm Prajwal Gautam (aka Prashant Gautam)
 
 <!-- About Me -->
 ### :man_technologist: &nbsp;About Me :
-I build with Python. I write blogs. I study Software Engineering in GCES. I never stop learning new things.
-- 🌱 Always learning - currently **Python**
+I build. I write blogs. I'm a Graduated Software Engineer from GCES. I never stop learning new things.
+- 🌱 Always learning
 - 💬 **Java, PHP, Python, C++, C, C#** - let's talk code!
 - 🌎 Open to remote work opportunities
 - ⚡ When I'm not coding, you can find me jamming to music or catching movies
