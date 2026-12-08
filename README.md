@@ -6,7 +6,7 @@ Sup, I'm Prajwal Gautam (aka Prashant Gautam)
 <br/>
 <!-- Typing SVG -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Developer;%20Computer+Science+Graduate;Music%20|%20Movie%20|%20Sports%20|%20%20Enthusiastic&center=true&width=480&height=45"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=Software+Developer;%20Computer+Science+Graduate;Music%20|%20Movie%20|%20Sports%20|%20%20Enthusiastic&center=true&width=480&height=45"></a>
 </p>
 <hr/>
 
